@@ -1,0 +1,21 @@
+{
+  "lastSyncedAt": "2026-11-08T01:22:34.231Z",
+  "lastSyncedAtLondon": "08/11/2026, 01:22:34",
+  "timezone": "Europe/London",
+  "schedule": [
+    "09:00",
+    "13:00"
+  ],
+  "sources": {
+    "config": "https://pacc.sa/config.json",
+    "qvpOccupations": "https://api.pacc.sa/qvp/api/v1/external/occupations",
+    "svpOccupations": "https://svp-international-api.pacc.sa/api/v1/web_service/international_occupations",
+    "countries": "https://api.pacc.sa/qvp/api/v1/candidate/nationalities"
+  },
+  "counts": {
+    "occupations": 2565,
+    "qvpRaw": 1316,
+    "svpRaw": 1250,
+    "countries": 253
+  }
+}

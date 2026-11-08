@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+.vercel
+scripts/.pacc-sync.log
+scripts/.pacc-scheduler.out.log
+scripts/.pacc-scheduler.err.log
+scripts/.pacc-last-slots.json
